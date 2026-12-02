@@ -1,85 +1,77 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="mxnuchim's GitHub profile" src="dark_mode.svg" />
+  <img alt="Manuchim Oliver, Senior Backend Engineer" src="dark_mode.svg" />
 </picture>
 
-# <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> Hi there, I'm Manuchim
+# Hi, I'm Manuchim
 
-[![Website](https://img.shields.io/badge/github-grey?style=for-the-badge&url=https%3A%2F%2Fmanuchimoliver.vercel.app)](https://manuchimoliver.vercel.app/)
-[![Medium](https://img.shields.io/badge/Twitter-black?style=for-the-badge&logo=medium&logoColor=white&link=https://twitter.com/manuchim_ix)](https://twitter.com/manuchim_ix)
-[![Medium](https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium&logoColor=white&link=https://medium.com/@manuchimoliver779)](https://medium.com/@manuchimoliver779)
-[![Gmail Badge](https://img.shields.io/badge/-manuchimoliver779@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:manuchimoliver779@gmail.com)](mailto:manuchimoliver779@gmail.com)
+**Senior Backend Engineer.** I build payment systems and distributed backends that keep working when providers time out, events arrive late and traffic spikes.
 
-<br />
+7+ years building production services in TypeScript, Node.js, Go and Java on AWS and Kubernetes. Most recently at Startbutton Africa, building event-driven payment workflows across multiple African markets.
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mxnuchim&theme=highcontrast)](https://git.io/streak-stats)
+**Open to Senior Backend, Payments and Senior Software Engineering roles.** Remote or relocation.
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=mxnuchim&count_private=true&show_icons=true&include_all_commits=true)
+[Website](https://manuchim.com) · [LinkedIn](https://www.linkedin.com/in/manuchimoliver/) · [Email](mailto:manuchimoliver779@gmail.com) · [Writing](https://manuchimoliver.substack.com)
 
 ---
 
-## 🚀 Current Focus
-- :computer: AI engineering: agents, evals, and LLM infrastructure
-- Distributed systems & platform engineering
-- Cloud infrastructure, CI/CD, and observability
+## What I work on
 
----
+- **Payment workflows:** transaction state, retries, idempotency, reconciliation and recovery from provider failures, delayed events and partial failures.
+- **Event-driven systems:** RabbitMQ and Kafka pipelines, asynchronous processing, fault-tolerant consumers.
+- **Data and performance:** PostgreSQL schema and query optimisation, Redis caching.
+- **Infrastructure:** AWS (EKS, EC2, RDS), Docker, Kubernetes, Terraform, GitHub Actions, Prometheus and Grafana.
 
-## 👨🏽‍💻 About Me
-- Full-Stack Engineer and battle-tested DevOps Engineer  
-- I design, build, deploy, and monitor scalable web & mobile systems  
-- Strong focus on backend reliability, infrastructure, and developer experience  
-- Lifelong learner, gamer, and technical writer on [Medium](https://medium.com/@manuchimoliver779)
+## From production
 
----
-:mailbox: How to reach me: <a href="manuchimoliver779@gmail.com">manuchimoliver779@gmail.com</a>
+| Result | Where |
+|---|---|
+| Event-driven Go and Java services handling **2M+ daily requests at 99.9% availability** | Senta Finance |
+| Critical query latency cut from **8.4s to 420ms** through PostgreSQL and Redis work | Senta Finance |
+| Node.js orchestration layer serving **250K+ daily ML inference requests under 400ms** | Breezelearn |
+| Payment pipelines with retries and fault-tolerant processing across **multiple African markets** | Startbutton Africa |
 
-<a href="https://github.com/mxnuchim/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mxnuchim&theme=github_dark&layout=compact&hide_border=true" /></a> 
+## Selected work
 
-## Top repositories
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mxnuchim&repo=go-users-crud&theme=github_dark)](https://github.com/mxnuchim/go-users-crud)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mxnuchim&repo=tasks-api-spring&theme=github_dark)](https://github.com/mxnuchim/tasks-api-spring)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mxnuchim&repo=bookstore-server&theme=github_dark)](https://github.com/mxnuchim/bookstore-server)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mxnuchim&repo=Coffee-Shop-App-React-Native&theme=github_dark)](https://github.com/mxnuchim/Coffee-Shop-App-React-Native)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mxnuchim&repo=Financo&theme=github_dark)](https://github.com/mxnuchim/Financo)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mxnuchim&repo=nexus-gaming-landing-page&theme=github_dark)](https://github.com/mxnuchim/nexus-gaming-landing-page)
+| Project | What it is | Stack |
+|---|---|---|
+| [**RelayMQ**](https://github.com/mxnuchim/relaymq) | A lightweight, local-first message broker I'm building to understand broker internals, with built-in observability and a live view of how messages move and fail. *In progress.* | Go |
+| [**CodeScape**](https://github.com/mxnuchim/codescape) | Paste a GitHub repo and explore it as a 3D city. Built for the first week on a new codebase. [Live demo](https://codescape.manuchim.com) | TypeScript, GitHub API |
+| [**spring-security-asymmetric-encryption**](https://github.com/mxnuchim/spring-security-asymmetric-encryption) | Auth service with RSA-2048 signed JWTs: services verify tokens with the public key but can't forge them. Refresh token rotation, RBAC and audit trails. | Java, Spring Boot 3, PostgreSQL |
+| [**go-users-crud**](https://github.com/mxnuchim/go-users-crud) | A Go REST API reference built on Clean Architecture and the repository pattern. | Go, PostgreSQL |
 
+## Research
 
-## ⚡ Technologies
+**MSc dissertation, University of East London (2026):** *Predictive auto-scaling on real cluster traces.* When do LSTM and Transformer forecasts actually beat a naive baseline for scaling infrastructure? [Read more](https://manuchim.com)
 
-### Backend & Systems
+## Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-
-### Frontend (Web and Mobile)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-### Platform & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Infrastructure as Code](https://img.shields.io/badge/Infrastructure_as_Code-0A66C2?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-222222?style=flat-square)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql)
+Also comfortable across the frontend: React, Next.js and React Native.
 
-# Tooling & Others
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+## Writing
 
+I write and make short videos about **engineering judgment**: the trade-offs behind caching, retries, scaling and the decisions that hold up in production.
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=mxnuchim.mxnuchim)
+- [Engineering, After Hours](https://manuchimoliver.substack.com) on Substack
+- [LinkedIn](https://www.linkedin.com/in/manuchimoliver/)
+
+---
+
+**Hiring for backend or payments?** [manuchimoliver779@gmail.com](mailto:manuchimoliver779@gmail.com)
